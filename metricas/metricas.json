@@ -34,6 +34,11 @@
    "data": "2026-11-30",
    "seguidores": 43,
    "posts": 20
+  },
+  {
+   "data": "2026-12-01",
+   "seguidores": 43,
+   "posts": 20
   }
  ],
  "reels": {
@@ -110,6 +115,16 @@
      "comments": 1,
      "data": "2026-11-30",
      "envios_por_alcance": 0.0
+    },
+    {
+     "reach": 45,
+     "views": 62,
+     "saved": 0,
+     "shares": 0,
+     "likes": 4,
+     "comments": 1,
+     "data": "2026-12-01",
+     "envios_por_alcance": 0.0
     }
    ]
   },
@@ -155,6 +170,16 @@
      "likes": 9,
      "comments": 0,
      "data": "2026-11-30",
+     "envios_por_alcance": 0.0066
+    },
+    {
+     "reach": 152,
+     "views": 185,
+     "saved": 0,
+     "shares": 1,
+     "likes": 9,
+     "comments": 0,
+     "data": "2026-12-01",
      "envios_por_alcance": 0.0066
     }
    ]
