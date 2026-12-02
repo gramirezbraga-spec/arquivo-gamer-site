@@ -39,6 +39,11 @@
    "data": "2026-12-01",
    "seguidores": 43,
    "posts": 20
+  },
+  {
+   "data": "2026-12-02",
+   "seguidores": 44,
+   "posts": 21
   }
  ],
  "reels": {
@@ -125,6 +130,16 @@
      "comments": 1,
      "data": "2026-12-01",
      "envios_por_alcance": 0.0
+    },
+    {
+     "reach": 46,
+     "views": 63,
+     "saved": 0,
+     "shares": 0,
+     "likes": 4,
+     "comments": 1,
+     "data": "2026-12-02",
+     "envios_por_alcance": 0.0
     }
    ]
   },
@@ -181,6 +196,32 @@
      "comments": 0,
      "data": "2026-12-01",
      "envios_por_alcance": 0.0066
+    },
+    {
+     "reach": 153,
+     "views": 188,
+     "saved": 0,
+     "shares": 1,
+     "likes": 9,
+     "comments": 0,
+     "data": "2026-12-02",
+     "envios_por_alcance": 0.0065
+    }
+   ]
+  },
+  "17918036448501638": {
+   "arquivo": "021",
+   "jogo": "Grand Theft Auto V",
+   "historico": [
+    {
+     "reach": 113,
+     "views": 150,
+     "saved": 0,
+     "shares": 0,
+     "likes": 2,
+     "comments": 0,
+     "data": "2026-12-02",
+     "envios_por_alcance": 0.0
     }
    ]
   }
