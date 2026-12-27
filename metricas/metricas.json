@@ -164,6 +164,11 @@
    "data": "2026-12-26",
    "seguidores": 47,
    "posts": 25
+  },
+  {
+   "data": "2026-12-27",
+   "seguidores": 47,
+   "posts": 25
   }
  ],
  "reels": {
@@ -499,6 +504,16 @@
      "comments": 1,
      "data": "2026-12-26",
      "envios_por_alcance": 0.0
+    },
+    {
+     "reach": 46,
+     "views": 63,
+     "saved": 0,
+     "shares": 0,
+     "likes": 4,
+     "comments": 1,
+     "data": "2026-12-27",
+     "envios_por_alcance": 0.0
     }
    ]
   },
@@ -804,6 +819,16 @@
      "comments": 0,
      "data": "2026-12-26",
      "envios_por_alcance": 0.0065
+    },
+    {
+     "reach": 154,
+     "views": 190,
+     "saved": 0,
+     "shares": 1,
+     "likes": 9,
+     "comments": 0,
+     "data": "2026-12-27",
+     "envios_por_alcance": 0.0065
     }
    ]
   },
@@ -1059,6 +1084,16 @@
      "comments": 0,
      "data": "2026-12-26",
      "envios_por_alcance": 0.0
+    },
+    {
+     "reach": 120,
+     "views": 161,
+     "saved": 0,
+     "shares": 0,
+     "likes": 3,
+     "comments": 0,
+     "data": "2026-12-27",
+     "envios_por_alcance": 0.0
     }
    ]
   },
@@ -1304,6 +1339,16 @@
      "comments": 0,
      "data": "2026-12-26",
      "envios_por_alcance": 0.0
+    },
+    {
+     "reach": 33,
+     "views": 61,
+     "saved": 0,
+     "shares": 0,
+     "likes": 3,
+     "comments": 0,
+     "data": "2026-12-27",
+     "envios_por_alcance": 0.0
     }
    ]
   },
@@ -1498,6 +1543,16 @@
      "likes": 2,
      "comments": 0,
      "data": "2026-12-26",
+     "envios_por_alcance": 0.0
+    },
+    {
+     "reach": 126,
+     "views": 151,
+     "saved": 0,
+     "shares": 0,
+     "likes": 2,
+     "comments": 0,
+     "data": "2026-12-27",
      "envios_por_alcance": 0.0
     }
    ]
